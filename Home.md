@@ -1,0 +1,4 @@
+Welcome to the calabozo-pixelado-dominicano wiki!
+
+TODO:
+* Move https://github.com/LSLSpanish/translation_GPLv3_to_spanish to a non-commercial website as per https://www.gnu.org/licenses/translations.en.html
