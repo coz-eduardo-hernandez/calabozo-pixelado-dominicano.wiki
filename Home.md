@@ -7,4 +7,6 @@ Guía de estilo de Java
 * Encapsulación (miembros privados)
 * Use Underscores in Numeric Literals
 * Using Enhanced For Loops Instead of For Loops with a Counter
-* A method is marked with the @Override annotation whenever it is legal, except if 
+* A method is marked with the @Override annotation whenever it is legal, except if
+
+* [[Sincronización con Shattered Pixel Dungeon|sincronizacion]]
