@@ -8,7 +8,7 @@ Hay al menos tres ramas: upstream, master y working_coz
 Eres bienvenido a crear tus propias ramas de desarrollo en este repositorio, hacerla pública, y empujar los cambios con frecuencia. De esta manera se puede evitar trabajar en la misma tarea y se puede dar retroalimentacióno temprana. Los cambios pueden después unirse a la rama 'master'
 
 ## Monitorizando cambios
-* Planeado hacerse una vez cada dos semanas
+* Planeado hacerse una vez cada dos semanas, para que no haya cambios en el origen que duren más de ese tiempo sin unirse
 1. Sincroniza la rama remota 'upstream' con el origen
 
 ## Actualizando la rama 'master' desde 'upstream'
