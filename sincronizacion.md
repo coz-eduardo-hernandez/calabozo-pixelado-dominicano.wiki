@@ -1,4 +1,4 @@
-Como mantener esta bifurcación actualizada
+Mantener las nuevas capacidades de Shattered Pixel Dungeon (SPD) a una bifurcación con muchos cambios no es trivial. Por eso más que un proceso de unir los cambios desde SPD es un proceso de portabilidad desde SPD
 
 Hay al menos tres ramas: upstream, master y working_coz
 * master es la que debe usarse como base para el desarrollo y las liberaciones. El historial nunca se reescribe, así que no se usa git rebase, squash o cherry-pick
