@@ -4,4 +4,4 @@ TODO:
 * Move https://github.com/LSLSpanish/translation_GPLv3_to_spanish to a non-commercial website as per https://www.gnu.org/licenses/translations.en.html
 
 * [[Guía de estilo de Java|estilo_java]]
-* [[Sincronización con Shattered Pixel Dungeon|sincronizacion]]
+* [[Portabilidad desde Shattered Pixel Dungeon|sincronizacion]]
