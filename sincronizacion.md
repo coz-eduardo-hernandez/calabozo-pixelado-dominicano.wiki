@@ -13,7 +13,7 @@ Eres bienvenido a crear tus propias ramas de desarrollo en este repositorio, hac
 
 ## Actualizando la rama 'master' desde 'upstream'
 
-* Planeado hacerse una vez cada dos semanas, con un mínimo de dos días después de monitorizar los cambios
+* Planeado hacerse tras sincronizar 'upstream' con el origen, tomará como mínimo dos días
 
 1. Hala de la rama remota 'upstream' a tu rama local 'upstream'
 2. Hala la rama local 'upstream' a la rama 'master'. Esto creará una confirmación de unión, que debe tener el mensaje "sync: unión de rama 'upstream' hasta la confirmación \<identificación SHA-1 de site dígitos>
@@ -21,6 +21,13 @@ Eres bienvenido a crear tus propias ramas de desarrollo en este repositorio, hac
 4. Arregla cualquier problema encontrado por las pruebas
 5. Empuja la rama 'master' local a la remota
 6. Si hay algún problema con las pruebas mismas, no el código funcional, arreglalas y envía los arreglos a la rama remota
+
+### Procesos comunes de unión
+
+Hay partes de SPD con los que se siempre se hace el mismo proceso:
+* Los archivos en core/src/main/java/com/coz/calabozopixeladodominicano/ui/changelist es una lista de cambios de SPD. Por eso, no son directamente aplicables a este projecto, si no que es mejor agregar la lista de cambios manualmente
+* Los cambios que tengan que ver con talentos no son aplicables
+* Los cambios que tengan que ver con noticias no son aplicables
 
 ## Actualizando tu rama local de desarrollo desde 'master'
 * Idealmente tu rama de desarrollo no tiene cambios no confirmados. Si los tiene, tendrás que esconder los cambios y arreglar los problemas de unión al momento de revelarlos
