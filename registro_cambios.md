@@ -4,5 +4,10 @@ Se usa `git log --abbrev-commit <SHA1-ID de la última confirmación de la liber
 
 Los mensajes se organizan en las siguientes categorias:
 
+* Mecánicas 
 * Gráficas: cambios visuales
+* Audio
+* Menu
+* Distribución
 * Arreglos: errores arreglados
+* Errores conocidos
