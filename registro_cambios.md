@@ -1,8 +1,8 @@
 El registro de cambios es para los jugadores, por eso no incluye cambios internos
 
-Se usa `git log <SHA1-ID de la última confirmación de la liberación anterior>..HEAD` para mostrar todos los mensajes de confirmación
+Se usa `git log --abbrev-commit <SHA1-ID de la última confirmación de la liberación anterior>..HEAD` para mostrar todos los mensajes de confirmación. git log también tiene las opciones `--author=<autor>`, `--committer=<persona que confirmó>, `--pretty=online` y `--grep=<contenido de mensaje` que ayudan a filtrar la información
 
-La información en los mensajes se organiza en las siguientes categorias:
+Los mensajes se organizan en las siguientes categorias:
 
 * Gráficas: cambios visuales
 * Arreglos: errores arreglados
