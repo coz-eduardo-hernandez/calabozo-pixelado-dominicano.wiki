@@ -5,3 +5,4 @@ TODO:
 
 * [[Guía de estilo de Java|estilo_java]]
 * [[Portabilidad desde Shattered Pixel Dungeon|sincronizacion]]
+* [[Creando un registro de cambios|registro_cambios]]
