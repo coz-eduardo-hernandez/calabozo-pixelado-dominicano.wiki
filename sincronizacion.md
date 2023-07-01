@@ -6,7 +6,7 @@ Hay al menos tres ramas: upstream, master y working_coz
 Eres bienvenido a crear tus propias ramas de desarrollo en este repositorio, hacerla pública, y empujar los cambios con frecuencia. De esta manera se puede evitar trabajar en la misma tarea y se puede dar retroalimentacióno temprana. Los cambios pueden después unirse a la rama 'master'
 
 ## Actualizando la rama 'master' de CPD desde SPD
-* Planeado hacerse antes de cada liberación, aunque puede que lo haga una vez cada dos semanas, para que no haya cambios en el origen que duren más de ese tiempo sin unirse
+Está planeado hacerse antes de cada liberación, aunque puede que lo haga una vez cada dos semanas, para que no haya cambios en el origen que duren más de ese tiempo sin unirse
 
 1. Sincroniza tu rama local 'upstream' con la rama 'master' remota de SPD
 2. Hala la rama local 'upstream' a la rama 'master'. Esto creará una confirmación de unión, que debe tener el mensaje "sync: unión de rama 'upstream' hasta la confirmación \<identificación SHA-1 de siete dígitos>
