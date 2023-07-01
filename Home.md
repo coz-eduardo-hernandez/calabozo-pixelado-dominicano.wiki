@@ -6,3 +6,6 @@ TODO:
 * [[Guía de estilo de Java|estilo_java]]
 * [[Portabilidad desde Shattered Pixel Dungeon|sincronizacion]]
 * [[Creación de un registro de cambios|registro_cambios]]
+
+## Abreviaciones
+* Shattered Pixel Dungeon (SPD)
