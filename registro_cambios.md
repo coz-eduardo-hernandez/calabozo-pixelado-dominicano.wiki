@@ -2,12 +2,22 @@ El registro de cambios es para los jugadores, por eso no incluye cambios interno
 
 Se usa `git log --abbrev-commit <SHA1-ID de la última confirmación de la liberación anterior>..HEAD` para mostrar todos los mensajes de confirmación. git log también tiene las opciones `--author=<autor>`, `--committer=<persona que confirmó>`, `--pretty=online` y `--grep=<contenido de mensaje` que ayudan a filtrar la información
 
-Los mensajes se organizan en las siguientes categorias:
+Los mensajes se distribuyen en las siguientes categorias:
 
-* Mecánicas 
-* Gráficas: cambios visuales
-* Audio
-* Menu
-* Distribución
-* Arreglos: errores arreglados
-* Errores conocidos
+\_== Clases ==_
+
+\_== Creaturas ==_
+
+\_== Objetos ==_
+
+\_== Calabozo ==_
+
+\_== Menú ==_
+
+\_== Distribución ==_
+
+\_== Arreglos ==_
+
+\_== Errores conocidos ==_
+
+Además, primero se ponen los mensajes de cosas agregadas, luego los cambios, y finalmente lo que se haya removido
