@@ -1,7 +1,7 @@
 Hay al menos tres ramas: upstream, master y working_coz
-* master es la que debe usarse como base para el desarrollo y las liberaciones. El historial nunca se reescribe, así que nunca se usa `git push --force` a esta rama
-* upstream representa la confirmación de Shattered Pixel Dungeon en la que master se basa. Sólo cambia para sincronizarse con el origen cuando se va a actualizar la rama 'master'
-* working_coz es una rama de desarrollo. Es pública para que otros puedan ver en que se está trabajando, pero no se debe basar más trabajo en esta. El historial de confirmaciones se reescribira frecuentemente
+* **master** es la que debe usarse como base para el desarrollo y las liberaciones. El historial nunca se reescribe, así que nunca se usa `git push --force` a esta rama
+* **upstream** representa la confirmación de Shattered Pixel Dungeon en la que master se basa. Sólo cambia para sincronizarse con el origen cuando se va a actualizar la rama 'master'
+* **working_coz** es una rama de desarrollo. Es pública para que otros puedan ver en que se está trabajando, pero no se debe basar más trabajo en esta. El historial de confirmaciones se reescribira frecuentemente
 
 Eres bienvenido a crear tus propias ramas de desarrollo en este repositorio, hacerla pública, y empujar los cambios con frecuencia. De esta manera se puede evitar trabajar en la misma tarea y se puede dar retroalimentacióno temprana. Los cambios pueden después unirse a la rama 'master'
 
