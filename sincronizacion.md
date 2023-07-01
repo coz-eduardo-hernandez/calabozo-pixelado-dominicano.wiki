@@ -1,26 +1,19 @@
-Mantener las nuevas capacidades de Shattered Pixel Dungeon (SPD) a una bifurcación con muchos cambios no es trivial. Por eso más que un proceso de unir los cambios desde SPD es un proceso de portabilidad desde SPD
-
 Hay al menos tres ramas: upstream, master y working_coz
-* master es la que debe usarse como base para el desarrollo y las liberaciones. El historial nunca se reescribe, así que no se usa git rebase, squash o cherry-pick
-* upstream representa la confirmación de Shattered Pixel Dungeon en la que master se basa. Sólo cambia para sincronizarse con el origen
+* master es la que debe usarse como base para el desarrollo y las liberaciones. El historial nunca se reescribe, así que nunca se usa `git push --force` a esta rama
+* upstream representa la confirmación de Shattered Pixel Dungeon en la que master se basa. Sólo cambia para sincronizarse con el origen cuando se va a actualizar la rama 'master'
 * working_coz es una rama de desarrollo. Es pública para que otros puedan ver en que se está trabajando, pero no se debe basar más trabajo en esta. El historial de confirmaciones se reescribira frecuentemente
 
 Eres bienvenido a crear tus propias ramas de desarrollo en este repositorio, hacerla pública, y empujar los cambios con frecuencia. De esta manera se puede evitar trabajar en la misma tarea y se puede dar retroalimentacióno temprana. Los cambios pueden después unirse a la rama 'master'
 
-## Monitorizando cambios
-* Planeado hacerse una vez cada dos semanas, para que no haya cambios en el origen que duren más de ese tiempo sin unirse
-1. Sincroniza la rama remota 'upstream' con el origen
+## Actualizando la rama 'master' de CPD desde SPD
+* Planeado hacerse antes de cada liberación, aunque puede que lo haga una vez cada dos semanas, para que no haya cambios en el origen que duren más de ese tiempo sin unirse
 
-## Actualizando la rama 'master' desde 'upstream'
-
-* Planeado hacerse tras sincronizar 'upstream' con el origen, tomará como mínimo dos días
-
-1. Hala de la rama remota 'upstream' a tu rama local 'upstream'
-2. Hala la rama local 'upstream' a la rama 'master'. Esto creará una confirmación de unión, que debe tener el mensaje "sync: unión de rama 'upstream' hasta la confirmación \<identificación SHA-1 de site dígitos>
+1. Sincroniza tu rama local 'upstream' con la rama 'master' remota de SPD
+2. Hala la rama local 'upstream' a la rama 'master'. Esto creará una confirmación de unión, que debe tener el mensaje "sync: unión de rama 'upstream' hasta la confirmación \<identificación SHA-1 de siete dígitos>
 3. Corre las pruebas unitarias (si hay alguna). Otros tipos de pruebas puede que se agregen en el futuro
 4. Arregla cualquier problema encontrado por las pruebas
-5. Empuja la rama 'master' local a la remota
-6. Si hay algún problema con las pruebas mismas, no el código funcional, arreglalas y envía los arreglos a la rama remota
+5. Empuja las ramas 'upstream' y 'master' locales las remotas
+6. Si hay algún problema con las pruebas mismas, no el código funcional, arreglalas y envía los arreglos a la rama 'master' remota
 
 ### Procesos comunes de unión
 
