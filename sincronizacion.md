@@ -23,7 +23,7 @@ Hay partes de SPD con los que se siempre se hace el mismo proceso:
 * Los cambios que tengan que ver con noticias no son aplicables
 
 ## Actualizando tu rama local de desarrollo desde 'master'
-* Idealmente tu rama de desarrollo no tiene cambios no confirmados. Si los tiene, tendrás que esconder los cambios y arreglar los problemas de unión al momento de revelarlos
+Idealmente tu rama de desarrollo no tiene cambios no confirmados. Si los tiene, tendrás que esconder los cambios y arreglar los problemas de unión al momento de revelarlos
 
 1. Hala la rama 'master' remota a la rama 'master' local
 2. Esconde los cambios locales de la rama de desarrollo
