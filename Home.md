@@ -8,4 +8,5 @@ TODO:
 * [[Creación de un registro de cambios|registro_cambios]]
 
 ## Abreviaciones
+* Calabozo Pixelado Dominicano (CPD)
 * Shattered Pixel Dungeon (SPD)
