@@ -6,6 +6,7 @@ TODO:
 * [[Guía de estilo de Java|estilo_java]]
 * [[Sincronización entre repositorios|sincronizacion]]
 * [[Creación de un registro de cambios|registro_cambios]]
+* [[Sugerencias de herramientas|herramientas]]
 
 ## Abreviaciones
 * Calabozo Pixelado Dominicano (CPD)
