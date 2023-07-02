@@ -1,3 +1,5 @@
+## Convenciones
+Estas son instrucciones que muchos programadores de Java usan:
 
 * The source filename is the name of its top-level class, plus .java
 * One top-level class per file
@@ -10,10 +12,40 @@
 * Class and interface names use camelcase
 * Functions use camelcase with the first letter as lowercase
 
-* Encapsulación (miembros privados)
+* Sólo las variables finales estáticas pueden ser públicas
 * Use Underscores in Numeric Literals
 * Using Enhanced For Loops Instead of For Loops with a Counter
 * A method is marked with the @Override annotation whenever it is legal, except if
+
+* Cada función debe hacer una sola cosa
+
+* Usa break en el último caso de una declaración switch
+* Funciones get/set usan el nombre de la variable correspondiente
+
+* Usa tercera persona en los comentarios
+
+* Documenta usando Javadoc las clases, métodos públicos, y métodos protegidos
+* Los métodos privados pueden tener comentarios, pero no es requerido
+* Usa un asterisco al principio de cada línea en un comentario de Javadoc
+* Describe la clase o función diciendo que hace, no como ni por qué
+* La primera línea empieza con un verbo, y es un resumen del resultado de la función
+* La primera línea es un párrafo separado
+* No uses @link en la primera línea, si no @code
+* Documenta los efectos colaterales
+* Documenta detalles de la implementación que no son iguales que la descripción
+* Para referirte a una instancia de la clase, usa 'this'
+* A partir de la segunda línea, usa @link para la primera vez que te refieres a una clase o método. Usa @code para las referencias subsecuentes
+* No uses @code para null, true o false
+* Una línea por oración
+* Entre párrafos, coloca una línea con <p>
+* Usa @param para todos los argumentos, @return y @throws para todas las excepciones, y en ese orden
+* Coloca una línea vacía entre los grupos de @param, @return y @throws
+* @param debe tener dos espacios tras el nombre de la variable
+* @param debe documentar que ocurre si se pasan diferentes valores, incluyendo null. Es aceptable decir que la función no maneja null
+* @returns debe describir el tipo de la variable, y si es un objeto o clase, mencionarla
+* No uses @author, @version, @since, @see, o @deprecated
+
+I would add that, whatever your documentation guidelines, they should be described in the Javadoc of package-info.java at the highest appropriate level in the project, or in overview.html
 
 ## Diferentes con las convenciones
 Aunque Oracle tiene [convenciones](https://www.oracle.com/java/technologies/javase/codeconventions-contents.html) usadas casi universalmente, hay ciertas cosas que prefiero sobre esas convenciones
