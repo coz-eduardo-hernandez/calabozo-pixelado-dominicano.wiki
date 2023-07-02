@@ -1,27 +1,35 @@
 ## Convenciones
 Estas son instrucciones que muchos programadores de Java usan:
 
-* The source filename is the name of its top-level class, plus .java
-* One top-level class per file
-* 4 space indentation
-* 120 character line limit, except for package and import statements which are limitless
-* 
+### Generales
+* El nombre del archivo de código fuente es el nombre de su clase de nivel superior, más .java
+* Indentación de 4 espacios
+* Límite de 120 caracteres por línea, excepto para declaraciones de package e import que no tienen límite
 
+### Encabezados
 * Copyright information at the top
 * No wildcard imports
+
+### Clases
+* Una sola clase superior por archivo
 * Class and interface names use camelcase
 * Functions use camelcase with the first letter as lowercase
 
+### Funciones
+* Cada función debe hacer una sola cosa
+* Funciones get/set usan el nombre de la variable correspondiente
+* A method is marked with the @Override annotation whenever it is legal, except if?
+
+## Variables
 * Sólo las variables finales estáticas pueden ser públicas
 * Use Underscores in Numeric Literals
+
+## Declaraciones
 * Using Enhanced For Loops Instead of For Loops with a Counter
-* A method is marked with the @Override annotation whenever it is legal, except if
-
-* Cada función debe hacer una sola cosa
-
 * Usa break en el último caso de una declaración switch
-* Funciones get/set usan el nombre de la variable correspondiente
 
+
+### Comentarios
 * Usa tercera persona en los comentarios
 
 * Documenta usando Javadoc las clases, métodos públicos, y métodos protegidos
