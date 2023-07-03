@@ -5,6 +5,9 @@ Estas son instrucciones que muchos programadores de Java usan:
 * El nombre del archivo de código fuente es el nombre de su clase de nivel superior, más .java
 * Indentación de 4 espacios
 * Límite de 120 caracteres por línea, excepto para declaraciones de package e import que no tienen límite
+* Usa StringBuffer en vez de concatenar texto
+* Enum > grupos de constantes
+* toArray > elementAt
 
 ### Encabezados
 * Copyright information at the top
@@ -20,12 +23,13 @@ Estas son instrucciones que muchos programadores de Java usan:
 * Funciones get/set usan el nombre de la variable correspondiente
 * A method is marked with the @Override annotation whenever it is legal, except if?
 
-## Variables
+### Variables
+* Agrupa las variables en privadas, protegidas y públicas
 * Sólo las variables finales estáticas pueden ser públicas
 * Use Underscores in Numeric Literals
 
-## Declaraciones
-* Using Enhanced For Loops Instead of For Loops with a Counter
+### Declaraciones
+* Using Enhanced For Loops Instead of For Loops with a Counter a menos de que enlentezca al programa
 * Usa break en el último caso de una declaración switch
 
 
