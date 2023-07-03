@@ -1,6 +1,6 @@
 ## Git
 * Si git se queja de objetos sueltos (loose objects), esto significa que hay confirmaciones que no están en una secuencia apuntadas por ninguna rama. Esto puede pasar por muchas razones, siendo una de ellas las reservas (stashes). Git usualmente los objetos sueltos tras dos semanas, pero si no estás trabajando con esas confirmaciones, puedes borrarlas para suprimir el mensaje con `git reflog expire --expire-unreachable=now --all` y luego `git gc --prune=now`
-* Si hay conflictos durante un 'rebase', después de resolverlos puedes usar `git rebase --continue` para seguir adelante
+* Si hay conflictos durante un 'rebase', después de resolverlos puedes usar `git rebase --continue` para seguir adelante o `git rebase --abort` para cancelar
 * Si marcaste un archivo en conflicto como resuelto por error, `git checkout -m <nombre de archivo>`restaura el conflicto
 * Si usas `git config --global diff.algorithm patience` las comparaciones serán más lentas (aprox. 30%) pero serán mejores. También está `--indent-heuristic` pero está activada por defecto
 * Puedes usar `git config merge.conflictstyle diff3` para obtener el contexto durante los conflictos
