@@ -3,9 +3,11 @@
 * Si hay conflictos durante un 'rebase', después de resolverlos puedes usar `git rebase --continue` para seguir adelante
 * Si marcaste un archivo en conflicto como resuelto por error, `git checkout -m <nombre de archivo>`restaura el conflicto
 * Si usas `git config --global diff.algorithm patience` las comparaciones serán más lentas (aprox. 30%) pero serán mejores. También está `--indent-heuristic` pero está activada por defecto
+* Puedes usar `git config merge.conflictstyle diff3` para obtener el contexto durante los conflictos
 
 ## Android Studio
 * Si estás acostumbrado a usar Vim, puede agregar el complemento de IdeaVim
 
 ## Vim diff
+* Puedes usar vim para comparar y unir código con `git config --global diff.tool vimdiff` y `git config --global merge.tool vimdiff`
 * Puedes usar el algoritmo 'patience' y la heurística de indentación con `set diffopt+=algorithm:patience,indent-heuristic`
