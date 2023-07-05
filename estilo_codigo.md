@@ -6,8 +6,6 @@ En general sigue las [convenciones de Oracle](https://www.oracle.com/java/techno
 
 También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/confluence/display/java/SEI+CERT+Oracle+Coding+Standard+for+Java) tiene muchas recomendaciones aplicables en general, a pesar de ser dirigido a otro público
 
-https://wiki.sei.cmu.edu/confluence/display/java/SEI+CERT+Oracle+Coding+Standard+for+Java
-
 * El nombre del archivo de código fuente es el nombre de su clase de nivel superior, más .java
 * Indentación de 4 espacios
 * Límite de 120 caracteres por línea, excepto para declaraciones de package e import que no tienen límite
