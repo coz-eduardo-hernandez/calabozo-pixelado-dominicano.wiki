@@ -67,9 +67,9 @@ I would add that, whatever your documentation guidelines, they should be describ
 ## Diferentes con las convenciones
 Aunque Oracle tiene [convenciones](https://www.oracle.com/java/technologies/javase/codeconventions-contents.html) usadas casi universalmente, hay ciertas cosas que prefiero sobre esas convenciones
 
-* _ al final del nombre de las variables y funciones privadas
+* usa guión bajo '_' al final del nombre de las variables y funciones privadas
 
-Razón: convencionalmente en Java se evitan los guiones bajos para que los nombres sean más cortos, sin embargo es más importante distinguir al instante si una variable pudo ser modificada por una clase base. Si se limitan las variables públicas a finales 
+Razón: convencionalmente en Java se evitan los guiones bajos para que los nombres sean más cortos, sin embargo es más importante distinguir al instante si una variable pudo ser modificada por una clase base. Aunque los ambientes integrados de desarrollo permiten ver el nivel de acceso de una variable en segundos, es más eficiente no tener que buscar esa información. También, aunque limitar las variables públicas a finales estáticas se elimina el riesgo de usar variables que deben ser privadas como públicas, no se elimina el riesgo de que una clase base haya modificado una variable protegida; en realidad lo importante no es saber que variables son privadas, sino cuáles son protegidas, lo cual se sabe por eliminación si se diferencian las variables pública y las privadas, pero las privadas se usan en menos código así que son un mejor candidato al sufijo
 
 * Los nombres de las variables están en minúscula, separando las palabras con un guión bajo '_'
 
