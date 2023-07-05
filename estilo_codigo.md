@@ -2,6 +2,11 @@
 Estas son instrucciones que muchos programadores de Java usan:
 
 ### Generales
+En general sigue las [convenciones de Oracle](https://www.oracle.com/java/technologies/javase/codeconventions-contents.html)
+También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/confluence/display/java/SEI+CERT+Oracle+Coding+Standard+for+Java) tiene muchas recomendaciones aplicables en general, a pesar de ser dirigido a otro público
+
+https://wiki.sei.cmu.edu/confluence/display/java/SEI+CERT+Oracle+Coding+Standard+for+Java
+
 * El nombre del archivo de código fuente es el nombre de su clase de nivel superior, más .java
 * Indentación de 4 espacios
 * Límite de 120 caracteres por línea, excepto para declaraciones de package e import que no tienen límite
@@ -25,7 +30,8 @@ Estas son instrucciones que muchos programadores de Java usan:
 
 ### Variables
 * Agrupa las variables en privadas, protegidas y públicas
-* Sólo las variables finales estáticas pueden ser públicas
+* Sólo las variables finales estáticas de tipos primitivos pueden ser públicas
+* Las variables finales estáticas se escriben en palabras mayúscula separadas por guiones bajos
 * Use Underscores in Numeric Literals
 
 ### Declaraciones
@@ -63,9 +69,11 @@ I would add that, whatever your documentation guidelines, they should be describ
 Aunque Oracle tiene [convenciones](https://www.oracle.com/java/technologies/javase/codeconventions-contents.html) usadas casi universalmente, hay ciertas cosas que prefiero sobre esas convenciones
 
 * _ al final del nombre de las variables y funciones privadas
-Razón: convencionalmente en Java se evitan los guiones bajos para que los nombres sean más cortos, sin embargo es más importante saber rápidamente si una variable pudo ser modificada por una clase base
+
+Razón: convencionalmente en Java se evitan los guiones bajos para que los nombres sean más cortos, sin embargo es más importante distinguir al instante si una variable pudo ser modificada por una clase base. Si se limitan las variables públicas a finales 
 
 * Los nombres de las variables están en minúscula, separando las palabras con un guión bajo '_'
+
 Razón: convencionalmente en Java se evitan los guiones bajos para que los nombres sean más cortos, pero es frecuente que una variable y una función tengan un nombre con las mismas palabras. Esto evita usar la variable cuando se quiere la función si se olvidan los paréntesis. Además, al diferenciarlos tan aparentemente la mente permite entender más rapidamente el código que se lee
 
 https://betterprogramming.pub/useful-tips-for-naming-your-variables-8139cc8d44b5
