@@ -3,6 +3,7 @@ Estas son instrucciones que muchos programadores de Java usan:
 
 ### Generales
 En general sigue las [convenciones de Oracle](https://www.oracle.com/java/technologies/javase/codeconventions-contents.html)
+
 También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/confluence/display/java/SEI+CERT+Oracle+Coding+Standard+for+Java) tiene muchas recomendaciones aplicables en general, a pesar de ser dirigido a otro público
 
 https://wiki.sei.cmu.edu/confluence/display/java/SEI+CERT+Oracle+Coding+Standard+for+Java
