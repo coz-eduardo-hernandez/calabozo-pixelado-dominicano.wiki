@@ -9,5 +9,7 @@
 * Si estás acostumbrado a usar Vim, puede agregar el complemento de IdeaVim
 
 ## Vim diff
-* Puedes usar vim para comparar y unir código con `git config --global diff.tool vimdiff` y `git config --global merge.tool vimdiff`. Para invocar esta herramienta usa `git mergetool .` en el directorio superior
+* Puedes usar vim para comparar y unir código con `git config --global diff.tool vimdiff` y `git config --global merge.tool vimdiff`
+* Para invocar esta herramienta usa `git mergetool .` en el directorio superior
+* Puede ser que quieras deshabilitar los respaldos de los conflictos con `git config --global mergetool.keepBackup false`. Alternativamente, al terminar de resolver los conflictos puedes eliminar todos los archivos que no son parte del repositorio con `git clean -f` 
 * Puedes usar el algoritmo 'patience' y la heurística de indentación con `set diffopt+=algorithm:patience,indent-heuristic`
