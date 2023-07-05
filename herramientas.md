@@ -9,5 +9,5 @@
 * Si estás acostumbrado a usar Vim, puede agregar el complemento de IdeaVim
 
 ## Vim diff
-* Puedes usar vim para comparar y unir código con `git config --global diff.tool vimdiff` y `git config --global merge.tool vimdiff`
+* Puedes usar vim para comparar y unir código con `git config --global diff.tool vimdiff` y `git config --global merge.tool vimdiff`. Para invocar esta herramienta usa `git mergetool .` en el directorio superior
 * Puedes usar el algoritmo 'patience' y la heurística de indentación con `set diffopt+=algorithm:patience,indent-heuristic`
