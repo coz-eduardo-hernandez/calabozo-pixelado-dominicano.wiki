@@ -21,6 +21,7 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 * Una sola clase superior por archivo
 * Class and interface names use camelcase
 * Functions use camelcase with the first letter as lowercase
+* Usa clases finales siempre que puedas
 
 ### Funciones
 * Cada función debe hacer una sola cosa
@@ -29,6 +30,7 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 
 ### Variables
 * Agrupa las variables en privadas, protegidas y públicas
+* Usa variables finales siempre que puedas
 * Sólo las variables finales estáticas de tipos primitivos pueden ser públicas
 * Las variables finales estáticas se escriben en palabras mayúscula separadas por guiones bajos
 * Use Underscores in Numeric Literals
