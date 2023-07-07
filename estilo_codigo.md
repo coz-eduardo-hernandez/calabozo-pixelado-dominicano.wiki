@@ -32,6 +32,9 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 * Sólo las variables finales estáticas de tipos primitivos pueden ser públicas
 * Las variables finales estáticas se escriben en palabras mayúscula separadas por guiones bajos
 * Use Underscores in Numeric Literals
+* Si tienes un grupo de constantes del mismo tipo, usa un enum
+* Si tienes un grupo de constantes relacionadas pero de tipos diferentes, encapsúlalas dentro de una clase final, con acceso limitado al paquete si es posible
+* Cololario de lo dicho arriba: no uses interfaces o clases abstractas para guardar constantes
 
 ### Declaraciones
 * Using Enhanced For Loops Instead of For Loops with a Counter a menos de que enlentezca al programa
@@ -74,5 +77,9 @@ Razón: convencionalmente en Java se evitan los guiones bajos para que los nombr
 * Los nombres de las variables están en minúscula, separando las palabras con un guión bajo '_'
 
 Razón: convencionalmente en Java se evitan los guiones bajos para que los nombres sean más cortos, pero es frecuente que una variable y una función tengan un nombre con las mismas palabras. Esto evita usar la variable cuando se quiere la función si se olvidan los paréntesis. Además, al diferenciarlos tan aparentemente la mente permite entender más rapidamente el código que se lee
+
+* No uses funciones en los enum
+
+Razón: aunque los valores enumerados tienen la ventaja de asegurar que una variable nunca tendra un valor inesperado, cuando se les agregan funciones hay que hacerlo en la misma declaración del enum. No es posible separar los valores enumerados en diferentes archivos, y además de por sí ya hay un nivel de identación. Usar funciones en un enum no permite separar los datos (valores enumerados) de la conducta, ni la interface de la implementación. Es mejor poner los valores enumerados en una clase final en su propio archivo. 
 
 https://betterprogramming.pub/useful-tips-for-naming-your-variables-8139cc8d44b5
