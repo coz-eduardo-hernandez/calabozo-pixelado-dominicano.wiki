@@ -33,10 +33,14 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 * Documenta con javadoc los métodos públicos, y métodos protegidos
 * Los métodos privados pueden tener comentarios, pero no es requerido
 * La primera línea de javadoc empieza con un verbo, y es un resumen del resultado de la función
+* No es necesario describir que hacen funciones de acceso (getter, setter) puras
 * Describe la función diciendo que hace, no como ni por qué
 * Documenta los efectos colaterales
 * Documenta detalles de la implementación que no son iguales que la descripción
-* En javadoc usa @param para todos los argumentos, @return (excepto con constructores) y @throws para todas las excepciones, y en ese orden
+* En javadoc usa @param para todos los argumentos
+* En javadoc usa @return excepto con constructores
+* En javadoc usa @throws para todas las excepciones
+* En javadoc, el orden es @param, @return, @throws
 * En javadoc coloca una línea vacía entre los grupos de @param, @return y @throws
 * En javadoc @param debe tener dos espacios tras el nombre de la variable
 * En javadoc @param debe documentar que ocurre si se pasan diferentes valores, incluyendo null. Es aceptable decir que la función no maneja null
