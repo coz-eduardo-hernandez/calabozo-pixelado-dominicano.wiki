@@ -68,6 +68,7 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 * Una línea por oración
 * Entre párrafos, coloca una línea con <p>
 * No uses @author, @version, @since, @see, o @deprecated
+* No es necesario documentar los paquetes
 
 I would add that, whatever your documentation guidelines, they should be described in the Javadoc of package-info.java at the highest appropriate level in the project, or in overview.html
 
