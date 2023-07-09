@@ -31,7 +31,7 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 * Funciones get/set usan el nombre de la variable correspondiente
 * A method is marked with the @Override annotation whenever it is legal, except if?
 * Documenta con javadoc los métodos públicos, y métodos protegidos
-* No es necesario documentar las funciones de acceso (getter, setter) puras
+* No es necesario documentar las funciones de acceso (getter, setter) puras, ni main()
 * Los métodos privados pueden tener comentarios, pero no es requerido
 * La primera línea de javadoc empieza con un verbo, y es un resumen del resultado de la función
 * Describe la función diciendo que hace, no como ni por qué
