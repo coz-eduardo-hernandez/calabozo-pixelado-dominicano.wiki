@@ -23,7 +23,7 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 * Functions use camelcase with the first letter as lowercase
 * Usa clases finales siempre que puedas
 * Documenta usando Javadoc todas las clases
-* Describe la clase diciendo que hace, no como ni por qué
+* Describe la clase diciendo que es la clase (que representa)
 * Para referirte a una instancia de la clase, usa 'this'
 
 ### Funciones
