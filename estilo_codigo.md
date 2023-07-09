@@ -36,7 +36,7 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 * Describe la función diciendo que hace, no como ni por qué
 * Documenta los efectos colaterales
 * Documenta detalles de la implementación que no son iguales que la descripción
-* En javadoc usa @param para todos los argumentos, @return y @throws para todas las excepciones, y en ese orden
+* En javadoc usa @param para todos los argumentos, @return (excepto con constructores) y @throws para todas las excepciones, y en ese orden
 * En javadoc coloca una línea vacía entre los grupos de @param, @return y @throws
 * En javadoc @param debe tener dos espacios tras el nombre de la variable
 * En javadoc @param debe documentar que ocurre si se pasan diferentes valores, incluyendo null. Es aceptable decir que la función no maneja null
