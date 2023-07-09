@@ -23,7 +23,7 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 * Functions use camelcase with the first letter as lowercase
 * Usa clases finales siempre que puedas
 * Documenta usando Javadoc todas las clases
-* Describe la clase o función diciendo que hace, no como ni por qué
+* Describe la clase diciendo que hace, no como ni por qué
 * Para referirte a una instancia de la clase, usa 'this'
 
 ### Funciones
@@ -33,6 +33,7 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 * Documenta con javadoc los métodos públicos, y métodos protegidos
 * Los métodos privados pueden tener comentarios, pero no es requerido
 * La primera línea de javadoc empieza con un verbo, y es un resumen del resultado de la función
+* Describe la función diciendo que hace, no como ni por qué
 * Documenta los efectos colaterales
 * Documenta detalles de la implementación que no son iguales que la descripción
 * En javadoc usa @param para todos los argumentos, @return y @throws para todas las excepciones, y en ese orden
