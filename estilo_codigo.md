@@ -22,11 +22,25 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 * Class and interface names use camelcase
 * Functions use camelcase with the first letter as lowercase
 * Usa clases finales siempre que puedas
+* Documenta usando Javadoc todas las clases
+* Describe la clase o función diciendo que hace, no como ni por qué
+* Para referirte a una instancia de la clase, usa 'this'
 
 ### Funciones
 * Cada función debe hacer una sola cosa
 * Funciones get/set usan el nombre de la variable correspondiente
 * A method is marked with the @Override annotation whenever it is legal, except if?
+* Documenta con javadoc los métodos públicos, y métodos protegidos
+* Los métodos privados pueden tener comentarios, pero no es requerido
+* La primera línea de javadoc empieza con un verbo, y es un resumen del resultado de la función
+* Documenta los efectos colaterales
+* Documenta detalles de la implementación que no son iguales que la descripción
+* En javadoc usa @param para todos los argumentos, @return y @throws para todas las excepciones, y en ese orden
+* En javadoc coloca una línea vacía entre los grupos de @param, @return y @throws
+* En javadoc @param debe tener dos espacios tras el nombre de la variable
+* En javadoc @param debe documentar que ocurre si se pasan diferentes valores, incluyendo null. Es aceptable decir que la función no maneja null
+* En javadoc @returns debe describir el tipo de la variable, y si es un objeto o clase, mencionarla
+
 
 ### Variables
 * Agrupa las variables en privadas, protegidas y públicas
@@ -45,26 +59,13 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 
 ### Comentarios
 * Usa tercera persona en los comentarios
-
-* Documenta usando Javadoc las clases, métodos públicos, y métodos protegidos
-* Los métodos privados pueden tener comentarios, pero no es requerido
 * Usa un asterisco al principio de cada línea en un comentario de Javadoc
-* Describe la clase o función diciendo que hace, no como ni por qué
-* La primera línea empieza con un verbo, y es un resumen del resultado de la función
-* La primera línea es un párrafo separado
-* No uses @link en la primera línea, si no @code
-* Documenta los efectos colaterales
-* Documenta detalles de la implementación que no son iguales que la descripción
-* Para referirte a una instancia de la clase, usa 'this'
+* La primera línea de javadoc es un párrafo separado
+* No uses @link en la primera línea de javadoc, si no @code
 * A partir de la segunda línea, usa @link para la primera vez que te refieres a una clase o método. Usa @code para las referencias subsecuentes
 * No uses @code para null, true o false
 * Una línea por oración
 * Entre párrafos, coloca una línea con <p>
-* Usa @param para todos los argumentos, @return y @throws para todas las excepciones, y en ese orden
-* Coloca una línea vacía entre los grupos de @param, @return y @throws
-* @param debe tener dos espacios tras el nombre de la variable
-* @param debe documentar que ocurre si se pasan diferentes valores, incluyendo null. Es aceptable decir que la función no maneja null
-* @returns debe describir el tipo de la variable, y si es un objeto o clase, mencionarla
 * No uses @author, @version, @since, @see, o @deprecated
 
 I would add that, whatever your documentation guidelines, they should be described in the Javadoc of package-info.java at the highest appropriate level in the project, or in overview.html
