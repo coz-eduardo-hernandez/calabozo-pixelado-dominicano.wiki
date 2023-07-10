@@ -73,6 +73,7 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 * Entre párrafos, coloca una línea con <p>
 * No uses @author, @version, @since, @see, o @deprecated
 * No es necesario documentar los paquetes
+* No es necesario documentar las pruebas
 
 ### Pruebas
 * Usa org.junit.jupiter.api.Assertions.* no la palabra clave assert. En dispositivos físicos Android assert está deshabilitado
