@@ -8,8 +8,7 @@
 ## Android Studio
 * Si estás acostumbrado a usar Vim, puede agregar el complemento de IdeaVim
 * Si agregas un nuevo directorio y no aparece en el proyecto, necesitas seleccionar File -> Invalidate Caches... -> Invalidate and Restart. Esto borrará la estructura del proyecto, reiniciará Android Studio, y regenerará la estructura
-
-Go To File >> Invalidate Caches/Restart
+* assert está deshabilitado en dispositivos físicos Android, excepto en emuladores así que para probar el programa es recomendado que uses una plataforma de escritorio o un dispositivo emulado
 
 ## Vim diff
 * Puedes usar vim para comparar y unir código con `git config --global diff.tool vimdiff` y `git config --global merge.tool vimdiff`
