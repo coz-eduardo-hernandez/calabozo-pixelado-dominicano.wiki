@@ -80,7 +80,7 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 
 I would add that, whatever your documentation guidelines, they should be described in the Javadoc of package-info.java at the highest appropriate level in the project, or in overview.html
 
-## Diferentes con las convenciones
+## Estilo diferente a lo convencional
 Aunque Oracle tiene [convenciones](https://www.oracle.com/java/technologies/javase/codeconventions-contents.html) usadas casi universalmente, hay ciertas cosas que prefiero sobre esas convenciones
 
 * usa guión bajo '_' al final del nombre de las variables y funciones privadas
@@ -96,3 +96,9 @@ Razón: convencionalmente en Java se evitan los guiones bajos para que los nombr
 Razón: aunque los valores enumerados tienen la ventaja de asegurar que una variable nunca tendra un valor inesperado, cuando se les agregan funciones hay que hacerlo en la misma declaración del enum. No es posible separar los valores enumerados en diferentes archivos, y además de por sí ya hay un nivel de identación. Usar funciones en un enum no permite separar los datos (valores enumerados) de la conducta, ni usar clases abstractas como interface. Es mejor poner los valores enumerados en una clase final en su propio archivo, y de ser posible con acceso limitado a su paquete
 
 https://betterprogramming.pub/useful-tips-for-naming-your-variables-8139cc8d44b5
+
+## Recomendaciones
+Hay cosas que usualmente no deben usarse pero en algunas situaciones pueden ser la mejor opción. No es necesario seguir lo recomendado aquí, pero el hacerlo hará más fácil trabajar con el código y es apreciado
+
+* Evita los 'singleton' y localizadores de servicios
+* Evita las clases anónimas
