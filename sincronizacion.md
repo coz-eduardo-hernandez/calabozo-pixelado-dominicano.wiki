@@ -9,7 +9,7 @@ Eres bienvenido a crear tus propias ramas de desarrollo en este repositorio, hac
 Está planeado hacerse antes de cada liberación, aunque puede que lo haga una vez cada dos semanas, para que no haya cambios en el origen que duren más de ese tiempo sin unirse
 
 1. Sincroniza tu rama local 'upstream' con la rama 'master' remota de SPD
-2. Cambia a la rama 'master'y hala con `git merge --squash upstream` la rama local 'upstream' a la rama 'master'. Alternativamente, puedes agregar las confirmaciones manualmente. La confirmación creada debe tener el mensaje "sync: unión de rama 'upstream' hasta la confirmación \<identificación SHA-1 de siete dígitos>
+2. Cambia a la rama 'master'y hala con `git merge --squash upstream` la rama local 'upstream' a la rama 'master'. Alternativamente, puedes agregar las confirmaciones manualmente. La confirmación creada debe tener el mensaje "sync: unión de rama 'upstream' hasta la confirmación \<identificación SHA-1 de siete dígitos>"
 3. Corre las pruebas unitarias (si hay alguna). Otros tipos de pruebas puede que se agregen en el futuro
 4. Arregla cualquier problema encontrado por las pruebas
 5. Empuja las ramas 'upstream' y 'master' locales las remotas
