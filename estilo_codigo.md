@@ -76,6 +76,7 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 * No es necesario documentar las pruebas
 
 ### Pruebas
+* No intentes probar interfaces, ni clases abstractas
 * Usa org.junit.jupiter.api.Assertions.* no la palabra clave assert. En dispositivos físicos Android assert está deshabilitado
 
 I would add that, whatever your documentation guidelines, they should be described in the Javadoc of package-info.java at the highest appropriate level in the project, or in overview.html
