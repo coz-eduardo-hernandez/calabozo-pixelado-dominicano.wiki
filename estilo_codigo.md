@@ -87,6 +87,7 @@ Las reglas anteriores son más flexibles para las pruebas. Lo importante es que 
 * Está permitido usar guión bajo '_' en los nombres de las pruebas
 * Examina una sola función por prueba
 * Examina una sola ruta de código por prueba
+* No repliques la lógica de la función a probar para el resultado esperado. Usa un valor fijo
 * Usa org.junit.jupiter.api.Assertions.* no la palabra clave assert. En dispositivos físicos Android assert está deshabilitado
 
 I would add that, whatever your documentation guidelines, they should be described in the Javadoc of package-info.java at the highest appropriate level in the project, or in overview.html
