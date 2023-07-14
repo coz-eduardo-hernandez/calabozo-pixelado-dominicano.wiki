@@ -81,9 +81,11 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 Las reglas anteriores son más flexibles para las pruebas. Lo importante es que las pruebas revisen todos los effectos de (casi) todas las rutas de código en condiciones parecidas a cuando el programa corre
 
 * No intentes probar interfaces, ni clases abstractas
-* Si una clase tiene un solo constructor, no lo pruebes
-* Dividir los grupos de palabras en los nombres de las funciones de prueba con guión bajo '_' está permitido
-* Examina una sola clase por prueba
+* Si una clase tiene un solo constructor, no lo pruebes directamente
+* El nombre de la prueba debe reflejar lo que se prueba y el resultado esperado
+* No incluyas el nombre de la función a probar en el nombre de la prueba
+* Está permitido usar guión bajo '_' en los nombres de las pruebas
+* Examina una sola función por prueba
 * Examina una sola ruta de código por prueba
 * Usa org.junit.jupiter.api.Assertions.* no la palabra clave assert. En dispositivos físicos Android assert está deshabilitado
 
