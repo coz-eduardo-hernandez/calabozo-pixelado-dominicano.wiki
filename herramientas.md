@@ -9,6 +9,7 @@
 * Si estás acostumbrado a usar Vim, puede agregar el complemento de IdeaVim
 * Si agregas un nuevo directorio y no aparece en el proyecto, necesitas seleccionar File -> Invalidate Caches... -> Invalidate and Restart. Esto borrará la estructura del proyecto, reiniciará Android Studio, y regenerará la estructura
 * assert está deshabilitado en dispositivos físicos Android, excepto en emuladores así que para probar el programa es recomendado que uses una plataforma de escritorio o un dispositivo emulado
+* Si ya has descargado todas las dependencias de construcción (lo que debe hacer pasado si compilaste exitosamente) puedes deshabilitar que Gradle revise si hay alguna dependencia que descargar en View -> Tool Windows -> Gradle y presionando el ícono correspondiente. Para construcciones incrementales esto puede acelerar la compilación en más de un 50%
 
 ## Vim diff
 * Puedes usar vim para comparar y unir código con `git config --global diff.tool vimdiff` y `git config --global merge.tool vimdiff`
