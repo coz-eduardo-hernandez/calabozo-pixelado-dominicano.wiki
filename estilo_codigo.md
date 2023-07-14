@@ -82,9 +82,10 @@ Las reglas anteriores son más flexibles para las pruebas. Lo importante es que 
 
 * No intentes probar interfaces, ni clases abstractas
 * Si una clase tiene un solo constructor, no lo pruebes
-* Usa org.junit.jupiter.api.Assertions.* no la palabra clave assert. En dispositivos físicos Android assert está deshabilitado
+* Dividir los grupos de palabras en los nombres de las funciones de prueba con guión bajo '_' está permitido
 * Examina una sola clase por prueba
 * Examina una sola ruta de código por prueba
+* Usa org.junit.jupiter.api.Assertions.* no la palabra clave assert. En dispositivos físicos Android assert está deshabilitado
 
 I would add that, whatever your documentation guidelines, they should be described in the Javadoc of package-info.java at the highest appropriate level in the project, or in overview.html
 
