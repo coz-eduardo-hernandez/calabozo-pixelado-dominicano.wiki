@@ -76,7 +76,7 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 * No es necesario documentar las pruebas
 
 ### Pruebas
-Las reglas anteriores son más flexibles para las pruebas. Lo importante es que las pruebas revisen todas las rutas de código
+Las reglas anteriores son más flexibles para las pruebas. Lo importante es que las pruebas revisen (casi) todas las rutas de código
 
 * No intentes probar interfaces, ni clases abstractas
 * Si una clase tiene un solo constructor, no lo pruebes
