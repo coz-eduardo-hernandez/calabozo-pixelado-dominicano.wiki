@@ -24,9 +24,22 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 * Usa clases finales siempre que puedas
 * Documenta usando Javadoc todas las clases
 * Describe la clase diciendo que es la clase (que representa)
-* Para referirte a una instancia de la clase, usa 'this'
+* Para referirte a una instancia de la clase, usa 'this
+
+### Variables
+* Agrupa las variables según si son estáticas o de la instancia, en ese orden
+* Sub-agrupa las variables según el acceso en públicas, protegidas, paquete (sin modificador) y privadas, en ese orden
+* Usa variables finales siempre que puedas
+* Sólo las variables finales estáticas de tipos primitivos pueden ser públicas
+* Las variables finales estáticas se escriben en palabras mayúscula separadas por guiones bajos
+* Use Underscores in Numeric Literals
+* Si tienes un grupo de constantes del mismo tipo, usa un enum
+* Si tienes un grupo de constantes relacionadas pero de tipos diferentes, encapsúlalas dentro de una clase final, con acceso limitado al paquete si es posible
+* Cololario de lo dicho arriba: no uses interfaces o clases abstractas para guardar constantes
 
 ### Funciones
+* Los constructores son las primeras funciones
+* Luego del constructor, agrupa las funciones según su relación entre ellas. Su acceso o si son estáticas es irrelevante
 * Cada función debe hacer una sola cosa
 * Funciones get/set usan el nombre de la variable correspondiente
 * A method is marked with the @Override annotation whenever it is legal, except if?
@@ -45,17 +58,6 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 * En javadoc @param debe tener dos espacios tras el nombre de la variable
 * En javadoc @param debe documentar que ocurre si se pasan diferentes valores, incluyendo null. Es aceptable decir que la función no maneja null
 * En javadoc @returns debe describir el tipo de la variable, y si es un objeto o clase, mencionarla
-
-
-### Variables
-* Agrupa las variables en privadas, protegidas y públicas
-* Usa variables finales siempre que puedas
-* Sólo las variables finales estáticas de tipos primitivos pueden ser públicas
-* Las variables finales estáticas se escriben en palabras mayúscula separadas por guiones bajos
-* Use Underscores in Numeric Literals
-* Si tienes un grupo de constantes del mismo tipo, usa un enum
-* Si tienes un grupo de constantes relacionadas pero de tipos diferentes, encapsúlalas dentro de una clase final, con acceso limitado al paquete si es posible
-* Cololario de lo dicho arriba: no uses interfaces o clases abstractas para guardar constantes
 
 ### Declaraciones
 * Using Enhanced For Loops Instead of For Loops with a Counter a menos de que enlentezca al programa
