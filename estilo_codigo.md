@@ -76,9 +76,13 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 * No es necesario documentar las pruebas
 
 ### Pruebas
+Las reglas anteriores son más flexibles para las pruebas. Lo importante es que las pruebas revisen todas las rutas de código
+
 * No intentes probar interfaces, ni clases abstractas
-* Usa org.junit.jupiter.api.Assertions.* no la palabra clave assert. En dispositivos físicos Android assert está deshabilitado
 * Si una clase tiene un solo constructor, no lo pruebes
+* Usa org.junit.jupiter.api.Assertions.* no la palabra clave assert. En dispositivos físicos Android assert está deshabilitado
+* Examina una sola clase por prueba
+* Examina una sola ruta de código por prueba
 
 I would add that, whatever your documentation guidelines, they should be described in the Javadoc of package-info.java at the highest appropriate level in the project, or in overview.html
 
