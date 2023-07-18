@@ -87,7 +87,7 @@ Las reglas anteriores son más flexibles para las pruebas. Lo importante es que 
 * Está permitido usar guión bajo '_' en los nombres de las pruebas
 * Examina una sola función por prueba
 * Examina una sola ruta de código por prueba
-* Es adecuado sólo probar los "getters" y no los "setters" ya que para probar el primero es necesario utilizar el segundo
+* Es adecuado probar sólo uno de los "getters" y los "setters" por cada variable, ya que para probar uno es necesario utilizar el otro
 * No repliques la lógica de la función a probar para el resultado esperado. Usa un valor fijo
 * Usa org.junit.jupiter.api.Assertions.* no la palabra clave assert. En dispositivos físicos Android assert está deshabilitado
 
