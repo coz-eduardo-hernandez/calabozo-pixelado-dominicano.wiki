@@ -88,8 +88,9 @@ Las reglas anteriores son más flexibles para las pruebas. Lo importante es que 
 * Examina una sola función por prueba
 * Examina una sola ruta de código por prueba
 * Es adecuado probar sólo uno de los "getters" y los "setters" por cada variable, ya que para probar uno es necesario utilizar el otro
+* No tienes que probar todos los efectos secundarios, pero prueba al menos uno
 * No repliques la lógica de la función a probar para el resultado esperado. Usa un valor fijo
-* Usa org.junit.jupiter.api.Assertions.* no la palabra clave assert. En dispositivos físicos Android assert está deshabilitado
+* Para las pruebas, usa org.junit.jupiter.api.Assertions.* no la palabra clave assert. En dispositivos físicos Android assert está deshabilitado
 
 I would add that, whatever your documentation guidelines, they should be described in the Javadoc of package-info.java at the highest appropriate level in the project, or in overview.html
 
