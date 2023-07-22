@@ -83,7 +83,7 @@ Las reglas anteriores son más flexibles para las pruebas. Lo importante es que 
 * No intentes probar interfaces, ni clases abstractas
 * Si una clase tiene un solo constructor, no lo pruebes directamente
 * El nombre de la prueba debe reflejar lo que se prueba y el resultado esperado. A veces una sola palabra puede reflejar ambos
-* No incluyas el nombre literal de la función a probar en el nombre de la prueba. Lo importante es qué hace la función como interface, no implementación
+* No bases el nombre de la prueba en el nombre de la función a probar. Lo importante es qué hace la función como interface, no implementación. Si el nombre de la función a probar dice que hace, entonces está bien usar el mismo nombre
 * Está permitido usar guión bajo '_' en los nombres de las pruebas
 * Examina una sola función por prueba
 * Examina una sola ruta de código por prueba
