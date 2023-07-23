@@ -105,7 +105,7 @@ Razón: convencionalmente en Java se evitan los guiones bajos para que los nombr
 
 Razón: convencionalmente en Java se evitan los guiones bajos para que los nombres sean más cortos, pero es frecuente que una variable y una función tengan un nombre con las mismas palabras. Esto evita usar la variable cuando se quiere la función si se olvidan los paréntesis. Además, al diferenciarlos tan aparentemente la mente permite entender más rapidamente el código que se lee
 
-* No uses funciones en los enum
+* No uses funciones en los enum, excepto si usas el patrón de visitante
 
 Razón: aunque los valores enumerados tienen la ventaja de asegurar que una variable nunca tendra un valor inesperado, cuando se les agregan funciones hay que hacerlo en la misma declaración del enum. No es posible separar los valores enumerados en diferentes archivos, y además de por sí ya hay un nivel de identación. Usar funciones en un enum no permite separar los datos (valores enumerados) de la conducta, ni usar clases abstractas como interface. Es mejor poner los valores enumerados en una clase final en su propio archivo, y de ser posible con acceso limitado a su paquete
 
