@@ -5,6 +5,7 @@ Hay cosas que usualmente no deben usarse pero en algunas situaciones pueden ser 
 * Evita las clases anónimas
 * Evita instanceof
 * Si vas a usar múltiples veces un switch para una misma variable o para un mismo tipo de clase, considera reemplazarlos por el patrón de visitante
+* Si vas a usar un enum, no uses funciones en ellos, a menos de que sea para implementar el patrón de visitante o todos los enum usan las mismas funciones
 * Prefiere @BeforeEach sobre @BeforeAll. @BeforeAll comparte valores con todas las pruebas, lo que es especialmente importante con variables estáticas 
 * Intenta no usar clases imitadas ('mocks') en las pruebas. Por ejemplo, es mejor implementar una interface con una clase vacía que usar una imitación de la interface
 * Organiza las pruebas en bloques de código, siendo el primero la configuración específica para esa prueba, luego lo que vas a probar, y finalmente la evaluación siempre que puedas. A veces romper esto es necesario para hacer la prueba más fácil de entender
