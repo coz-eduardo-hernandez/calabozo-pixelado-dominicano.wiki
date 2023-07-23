@@ -61,7 +61,6 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 
 ### Instrucciones
 * Using Enhanced For Loops Instead of For Loops with a Counter a menos de que enlentezca al programa
-* Patrón de visitante > switch
 * Usa break en el último caso de una declaración switch
 
 ### Comentarios
