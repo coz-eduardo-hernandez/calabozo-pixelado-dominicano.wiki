@@ -31,6 +31,7 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 * Sub-agrupa las variables según el acceso en públicas, protegidas, paquete (sin modificador) y privadas, en ese orden
 * Usa variables finales siempre que puedas
 * Sólo las variables finales estáticas de tipos primitivos pueden ser públicas
+* No uses var
 * Las variables finales estáticas se escriben en palabras mayúscula separadas por guiones bajos
 * Use Underscores in Numeric Literals
 * Si tienes un grupo de constantes del mismo tipo, usa un enum
