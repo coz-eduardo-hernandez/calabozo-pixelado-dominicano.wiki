@@ -59,10 +59,10 @@ También el [estándar del código seguro para Java](https://wiki.sei.cmu.edu/co
 * En javadoc @param debe documentar que ocurre si se pasan diferentes valores, incluyendo null. Es aceptable decir que la función no maneja null
 * En javadoc @returns debe describir el tipo de la variable, y si es un objeto o clase, mencionarla
 
-### Declaraciones
+### Instrucciones
 * Using Enhanced For Loops Instead of For Loops with a Counter a menos de que enlentezca al programa
+* Patrón de visitante > switch
 * Usa break en el último caso de una declaración switch
-
 
 ### Comentarios
 * Usa tercera persona en los comentarios
